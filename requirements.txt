@@ -1,0 +1,2 @@
+earthengine-api>=0.1.411
+streamlit>=1.30.0
